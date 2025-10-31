@@ -1,0 +1,9 @@
+<h2>carlist</h2>
+<ul>
+    @if(carNames.length >0){
+    <li *ngFor="let carName of carNames">{{carName}}</li>
+    }
+    @else{
+        <p>there is no car available</p>
+    }
+</ul>
